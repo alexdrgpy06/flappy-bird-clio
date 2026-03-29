@@ -88,7 +88,7 @@ function update(deltaTime) {
 
     // Boundary check
     if (birdY < 0) birdY = 0;
-    if (birdY + BIRD_HEIGHT > CANVAS_HEIGHT) {
+    if (birdY + BIRD_HEIGHT > CANVAS_HEIGHT - 20) { // Check collision with the ground line (20px)
         gameOver();
     }
 
